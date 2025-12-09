@@ -1,0 +1,70 @@
+# ==================================
+# 1. HEAVY AI MODELS & WEIGHTS (CRITICAL)
+# ==================================
+# Ignore all model weight files to prevent 15GB+ uploads
+*.bin
+*.safetensors
+*.pth
+*.pt
+*.h5
+*.ckpt
+*.gguf
+*.msgpack
+*.onnx
+
+# Specific Large Model Folders
+geochat-7B/
+geochat-vit-l/
+clip-encoder/
+clip_encoder/
+
+# ==================================
+# 2. PYTHON & ENVIRONMENT
+# ==================================
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Byte-compiled / Optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / Packaging
+dist/
+build/
+*.egg-info/
+
+# Logs
+*.log
+
+# ==================================
+# 3. IDE & SYSTEM FILES
+# ==================================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code / PyCharm Settings
+.vscode/
+.idea/
+
+# ==================================
+# 4. DOCKER & CONFIG
+# ==================================
+.wslconfig
+docker-compose.override.yml
+
+# ==================================
+# 5. OTHER
+# ==================================
+# Ignore the specific download script if you don't want it in the repo
